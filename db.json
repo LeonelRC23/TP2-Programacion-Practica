@@ -1,0 +1,29 @@
+{
+  "tasks": [
+    {
+      "title": "Prueba de creacion",
+      "date": "2026-05-22",
+      "completed": true,
+      "id": "LtaI84y0zlg"
+    },
+    {
+      "title": "bvhj",
+      "date": "2026-05-20",
+      "completed": false,
+      "id": "145zMDqElRU"
+    },
+    {
+      "title": "Ir al gimnasio",
+      "date": "2026-05-26",
+      "completed": true,
+      "id": "PVJRPP4-Qcw"
+    },
+    {
+      "title": "Prueba",
+      "date": "2026-05-21",
+      "completed": false,
+      "id": "_ZCFy4efK_I"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
